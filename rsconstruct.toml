@@ -12,6 +12,7 @@ src_files = ["README.md"]
 
 [processor.checker.zspell]
 src_dirs = ["exercises"]
+src_files = ["README.md"]
 
 # the scripts source each other: shellcheck, given all of them at once,
 # followed those; ishellcheck checks each file alone, so it needs -x
